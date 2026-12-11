@@ -1,0 +1,11 @@
+id,user,amount,time,city,device,merchant
+T01,asha,1200,2026-12-01 10:15,Pune,phone1,grocery
+T02,asha,900,2026-12-02 18:40,Pune,phone1,pharmacy
+T03,ravi,2500,2026-12-02 12:00,Delhi,laptop1,electronics
+T04,asha,1500,2026-12-03 09:30,Pune,phone1,grocery
+T05,asha,75000,2026-12-04 02:10,Mumbai,phone9,crypto_quick
+T06,ravi,2000,2026-12-05 14:00,Delhi,laptop1,grocery
+T07,ravi,2100,2026-12-05 14:02,Delhi,laptop1,grocery
+T08,ravi,2200,2026-12-05 14:04,Delhi,laptop1,grocery
+T09,ravi,2300,2026-12-05 14:06,Delhi,laptop1,grocery
+T10,ravi,18000,2026-12-06 11:00,Jaipur,laptop1,electronics
